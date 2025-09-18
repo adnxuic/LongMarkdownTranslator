@@ -1,0 +1,9 @@
+{
+    "SELECTED_MODEL": "QwenMT",
+    "Prompt": {
+        "QwenMT": "This is a paragraph about quantum mechanics. In the translation process, please take care to maintain the accuracy of the scientific terminology and to preserve as much as possible the professionalism and style of the original text.",
+        "DeepSeek": ""
+    },
+    "SourceLanguage": "",
+    "TargetLanguage": "Chinese"
+}
